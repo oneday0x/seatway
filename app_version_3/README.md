@@ -140,3 +140,9 @@ extended into this application. Its accessible validation pattern (message next 
 Version 1.1 includes the corrections from the Class 8 usability evaluation (see the course documents).
 Version 2 adds the Polish / English language switch.
 Version 3 adds the simulated payment with the confirmation check.
+
+## User documentation and usability materials
+
+The version 3 [documentation package](docs/README.md) contains the user manual, a welcome and
+support guide, moderated user-test scenarios, proposed usability measures and screenshots of the
+running application.

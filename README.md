@@ -10,4 +10,5 @@ University UX project – Mohamed Eisa and Ahmed Mohamed.
 | `app_version_2` | 2 | Version 1.1 plus a Polish / English language switch |
 | `app_version_3` | 3 | Version 2 plus a simulated payment step with a confirmation check |
 
-To run version 1, 2 or 3, open its folder and follow its README.
+To run version 1, 2 or 3, open its folder and follow its README. Version 3 also includes a
+[user manual, welcome and support guide, test scenarios, usability measures and screenshots](app_version_3/docs/README.md).
