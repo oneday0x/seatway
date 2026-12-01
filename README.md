@@ -11,5 +11,7 @@ University UX project – Mohamed Eisa and Ahmed Mohamed.
 | `app_version_3` | 3 | Version 2 plus a simulated payment step with a confirmation check |
 | `app_version_4` | 4 | Version 3 plus error handling (7 situations), a calendar, optional time, list of stations, a welcome screen and "?" help |
 
-To run version 1, 2, 3 or 4, open its folder and follow its README. Version 3 also includes a
-[user manual, welcome and support guide, test scenarios, usability measures and screenshots](app_version_3/docs/README.md).
+To run any version, open its folder and follow its README. The Class 10 documentation of the newest version
+(implementation, errors and recovery, user manual, welcome and help, test scenarios, usability measures and
+screenshots) is in [app_version_4/docs](app_version_4/docs/README.md). The version 3 documentation stays in
+[app_version_3/docs](app_version_3/docs/README.md).

@@ -167,4 +167,11 @@ The first prototype (single `index.html`, `script.js`, `style.css` with an in-me
 extended into this application. Its accessible validation pattern (message next to the field,
 `aria-invalid`, short pulse animation, kept data) is reused on the passenger form.
 Version 1.1 includes the corrections from the Class 8 usability evaluation (see the course documents).
-Version 2 adds the Polish / English language switch and the simulated payment.
+Version 2 adds the Polish / English language switch, version 3 the simulated payment.
+Version 4 adds the handling of seven error situations, the ideas from the Class 6 paper-prototype sessions
+(calendar, optional time, list of stations, "direct" label, save as PDF) and help in the app (welcome screen and "?").
+
+## Documentation
+
+The Class 10 documentation of this version (implementation, errors and recovery, user manual, welcome and help,
+test scenarios, usability measures and screenshots) is in [`docs`](./docs/README.md).
