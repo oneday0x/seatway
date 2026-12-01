@@ -9,6 +9,7 @@ University UX project – Mohamed Eisa and Ahmed Mohamed.
 | `app_version_1` | 1.1 | Full application: 10 screens, stops on the way, Spring Boot REST API, PostgreSQL; includes the corrections from the Class 8 usability evaluation |
 | `app_version_2` | 2 | Version 1.1 plus a Polish / English language switch |
 | `app_version_3` | 3 | Version 2 plus a simulated payment step with a confirmation check |
+| `app_version_4` | 4 | Version 3 plus error handling (7 situations), a calendar, optional time, list of stations, a welcome screen and "?" help |
 
-To run version 1, 2 or 3, open its folder and follow its README. Version 3 also includes a
+To run version 1, 2, 3 or 4, open its folder and follow its README. Version 3 also includes a
 [user manual, welcome and support guide, test scenarios, usability measures and screenshots](app_version_3/docs/README.md).
