@@ -11,9 +11,11 @@ University UX project – Mohamed Eisa and Ahmed Mohamed.
 | `app_version_3` | 3 | Version 2 plus a simulated payment step with a confirmation check |
 | `app_version_4` | 4 | Version 3 plus error handling (7 situations), a calendar, optional time, list of stations, a welcome screen and "?" help |
 | `app_version_5` | 5 | Version 4 plus 7 new stations (Zakopane, Warszawa, Poznań…) and journeys with changes, so every pair of stations works in both directions |
+| `app_version_5_1` | 5.1 | Version 5 plus seat choice: wishes (window, aisle, near the door, near the toilet, quiet carriage) with "Choose a seat for me", or choose the seat on the carriage map; one seat for every train (7 steps instead of 6) |
 
 To run any version, open its folder and follow its README. The Class 10 documentation
 (implementation, errors and recovery, user manual, welcome and help, test scenarios, usability measures and
 screenshots) was written for version 4 and is in [app_version_4/docs](app_version_4/docs/README.md); it is
-still valid for version 5, which only adds stations and journeys with changes. The version 3 documentation
+still valid for version 5, which only adds stations and journeys with changes, and for version 5.1, which adds
+the seat step (described in app_version_5_1/README.md). The version 3 documentation
 stays in [app_version_3/docs](app_version_3/docs/README.md).
